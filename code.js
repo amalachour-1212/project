@@ -74,13 +74,19 @@ hearts[2].onclick = function() {
 var trash = document.getElementsByClassName("fa-trash-alt");
 
 trash[0].onclick = function() {
+    quantity[0].innerHTML = 0;
+    updateTotal();
     trash[0].parentElement.parentElement.parentElement.remove();
 }
 
 trash[1].onclick = function() {
+    quantity[1].innerHTML = 0;
+    updateTotal();
     trash[1].parentElement.parentElement.parentElement.remove();
 }
 
 trash[2].onclick = function() {
+    quantity[2].innerHTML = 0;
+    updateTotal();
     trash[2].parentElement.parentElement.parentElement.remove();
 }
